@@ -1,50 +1,26 @@
-\# Credit Wise
+# Credit Wise
 
+Credit Wise is a machine learning project for credit analysis and prediction.  
+It uses supervised learning techniques to analyze customer data and build a model for prediction.
 
+## Features
+- Data loading and preprocessing
+- Exploratory Data Analysis (EDA)
+- Model training
+- Model evaluation
 
-A machine learning project for credit analysis and prediction.
+## Tech Stack
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
+## Files
+- `credit_wise.ipynb`
+- `loan_approval_data.csv`
 
-
-\## Features
-
-\- Data preprocessing
-
-\- Exploratory Data Analysis (EDA)
-
-\- Model training
-
-\- Performance evaluation
-
-
-
-\## Technologies
-
-\- Python
-
-\- Jupyter Notebook
-
-\- Pandas
-
-\- NumPy
-
-\- Scikit-learn
-
-\- Matplotlib
-
-\- Seaborn
-
-
-
-\## Files
-
-\- credit\_wise.ipynb
-
-\- loan\_approval\_data.csv
-
-
-
-\## Author
-
+## Author
 Rakshitha M H
-
